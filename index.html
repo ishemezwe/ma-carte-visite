@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Profil Marketing - John Doe</title>
+<style>
+  body {
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:#000;
+    color:#fff;
+  }
+  .container {
+    max-width:900px;
+    margin:0 auto;
+    padding:50px 20px;
+    background:#111111;
+  }
+  .top-section {
+    display:flex;
+    gap:30px;
+    margin-bottom:40px;
+    align-items:center;
+  }
+  .photo img {
+    width:200px; height:240px;
+    border-radius:15px; border:3px solid #000;
+    object-fit:cover;
+  }
+  .personal-info h2 { font-size:30px; margin-bottom:10px; }
+  .role { color:#bbb; font-weight:600; margin-bottom:20px; }
+  .section { margin-bottom:40px; }
+  .section h3 { font-size:20px; margin-bottom:15px; border-left:4px solid #000; padding-left:12px; }
+  .section ul { list-style:none; padding:0; }
+  .section ul li {
+    background:#000; padding:12px 15px;
+    border-radius:10px; margin-bottom:10px;
+    font-size:15px; color:#ccc;
+  }
+</style>
+</head>
+<body>
+
+<div id="app"></div>
+
+<script>
+  const app = document.getElementById("app");
+
+  app.innerHTML = `
+    <div class="container">
+      <div class="top-section">
+        <div class="photo">
+          <img src="https://i.imgur.com/WO9rfcT.png" alt="Photo Profil">
+        </div>
+        <div class="personal-info">
+          <h2>John Doe</h2>
+          <div class="role">Responsable Marketing & Ventes</div>
+          <p>Expert en stratégie commerciale, marketing digital et développement client. Passionné par l’innovation et l’optimisation des processus commerciaux pour générer une croissance durable.</p>
+        </div>
+      </div>
+      <div class="section">
+        <h3>Compétences</h3>
+        <ul>
+          <li>Marketing digital</li>
+          <li>Gestion CRM et relation client</li>
+          <li>SEO/SEM et campagnes publicitaires</li>
+          <li>Gestion des réseaux sociaux</li>
+          <li>Analyse et reporting commercial</li>
+        </ul>
+      </div>
+      <div class="section">
+        <h3>Expérience professionnelle</h3>
+        <ul>
+          <li>Responsable Marketing - Entreprise ABC (2021-présent)</li>
+          <li>Chef de Projet Commercial - Entreprise XYZ (2018-2021)</li>
+          <li>Assistant Marketing - Start-up LMN (2016-2018)</li>
+        </ul>
+      </div>
+      <div class="section">
+        <h3>Formation</h3>
+        <ul>
+          <li>Master Marketing et Management Commercial - Université de Bujumbura</li>
+          <li>Bachelor en Gestion d’Entreprise - Université de Bujumbura</li>
+        </ul>
+      </div>
+      <div class="section">
+        <h3>Projets / Réalisations</h3>
+        <ul>
+          <li>Mise en place de campagnes marketing multi-canaux</li>
+          <li>Optimisation des tunnels de vente pour e-commerce</li>
+          <li>Augmentation de la fidélisation client via CRM avancé</li>
+          <li>Lancement de nouveaux produits avec succès commercial</li>
+        </ul>
+      </div>
+      <div class="section">
+        <h3>Contact</h3>
+        <ul>
+          <li>Email : john.doe@email.com</li>
+          <li>Téléphone : +257 67 123 456</li>
+          <li>Adresse : Bujumbura, Burundi</li>
+          <li>LinkedIn : linkedin.com/in/johndoe</li>
+        </ul>
+      </div>
+    </div>
+  `;
+</script>
+
+</body>
+</html>
